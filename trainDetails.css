@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Baloo Bhai 2", sans-serif;
+    font-weight: 100;
+    color: rgb(255, 255, 255);
+
+
+}
+
+.container {
+
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.bgimg {
+    position: absolute;
+    z-index: 0;
+    width: 100vw;
+    height: 100vh;
+
+    object-fit: cover;
+
+}
+
+.main{
+    height: 80vh;
+    width: 50vw;
+    padding: 0.5%;
+}
+.trainInfo{
+    height: 50%;
+    text-align:start;
+}
+.header{
+    margin-top: 1%;
+    padding: 1%;
+    margin-bottom: 1%;
+}
+.trainCard{
+    padding: 2%;
+    position: relative;
+}
+.trainLocationSegment{
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.late{
+    color: rgb(255, 72, 0);
+}
+.notLate{
+    color: rgb(0, 255, 0);
+}
+.line{
+    position: absolute;
+    left: 41%;
+    width: 1.2vw;
+    background-color: rgba(0, 128, 0, 0.349);
+    height: 100%;
+}

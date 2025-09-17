@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;    
+}
+
+.bgimg{
+    position: absolute;
+    z-index: 0;
+    width: 100vw;
+    height: 100vh;
+
+    object-fit:cover;
+    
+}
+.travelDetails{
+    display: flex;
+    margin: 50px;
+}
+.inputField{
+    margin: 5px;
+    width: 100%; 
+}
+.infoBox{
+    position: relative;
+    z-index: 1;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.692);
+    opacity:1;
+    align-items: center;
+    
+}
+input[type="date"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-size: 14px;
+}
+input[type="text"]::placeholder{
+    color: rgb(78, 78, 78);
+    padding: 6px;
+    
+    
+
+}
+.inputField{
+    background-color: rgba(255, 255, 255, 0.747);
+    border:none;
+    outline: none;
+    padding: 7px;
+}
+.SubmitButton{
+    width: 20%;
+    margin: 10px;
+}
+
+@media screen and (max-width: 705px) {
+  .travelDetails{
+    display: flex;
+    flex-direction: column;
+  }
+  
+}
